@@ -8,3 +8,6 @@ wheels/
 
 # Virtual environments
 .venv
+
+notebooks/teste_files
+notebooks/teste.html
